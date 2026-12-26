@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10251f">
+<title>A Year to Remember — Christmas 2026</title>
+<style>
+:root{--green:#10251f;--green2:#19372d;--gold:#e7c98b;--cream:#f7f0e3;--muted:#c9c2b3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--green);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:48px 22px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 30%,#315444 0%,#19372d 35%,#10251f 75%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #d9bd7c33;border-radius:50%;width:min(80vw,720px);aspect-ratio:1;z-index:-1}
+.hero:after{width:min(65vw,570px)}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(3.1rem,9vw,7.2rem);font-weight:400;line-height:.95;margin:24px 0 18px}
+h1 em{color:var(--gold);font-weight:400}
+.lead{max-width:560px;margin:0 auto;color:#e4ddcf;font-size:clamp(1.05rem,2.5vw,1.3rem);line-height:1.7}
+button{border:1px solid var(--gold);background:transparent;color:var(--cream);padding:15px 24px;border-radius:40px;letter-spacing:.12em;text-transform:uppercase;font:11px Arial,sans-serif;cursor:pointer;transition:.25s}
+button:hover{background:var(--gold);color:var(--green);transform:translateY(-2px)}
+.hero button{margin-top:34px}
+.hint{margin-top:18px;color:#c9c2b3aa;font:10px Arial,sans-serif;letter-spacing:.12em}
+main{max-width:850px;margin:auto;padding:90px 24px 100px}
+section{margin:0 auto 90px;text-align:center}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(2rem,5vw,3.5rem);font-weight:400;line-height:1.1;margin:18px 0 24px}
+p{font-size:1.12rem;line-height:1.9;color:#e4ddcf}
+.highlight{color:var(--gold);font-style:italic}
+.rule{width:54px;height:1px;background:var(--gold);margin:28px auto}
+.names{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:30px 0}
+.name{padding:20px 12px;border:1px solid #e7c98b35;background:#ffffff08;border-radius:12px;color:var(--cream);font-size:1.12rem}
+.name small{display:block;margin-top:7px;color:var(--gold);font:9px Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.closing{padding:42px 24px;border:1px solid #e7c98b55;border-radius:18px;background:linear-gradient(145deg,#ffffff0c,#ffffff03)}
+.signature{font-size:1.5rem;color:var(--gold);font-style:italic;margin-top:22px}
+footer{text-align:center;padding:0 20px 45px;color:#c9c2b388;font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.hidden{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}
+.hidden.show{opacity:1;transform:none}
+#message{display:none}
+#message.show{display:block;animation:fade .9s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little Christmas reflection · 2026</div>
+    <h1>A Year to<br><em>Remember.</em></h1>
+    <p class="lead">The highs, the lows, the lessons, and the people who made the journey meaningful.</p>
+    <button id="open">Open my Christmas note</button>
+    <div class="hint">A MOMENT TO PAUSE · REFLECT · BE GRATEFUL</div>
+  </div>
+</header>
+<main id="message">
+  <section class="hidden">
+    <div class="kicker">Looking back with gratitude</div>
+    <h2>Not every year is a straight line.</h2>
+    <p>This year passed so fast — I barely saw it go. It was, honestly, one of the most challenging years I've had personally. I experienced emotions I had never experienced before. But looking back, I can see how much it all meant to me. Every experience, every challenge, and every unexpected turn left me with something worth carrying forward.</p>
+    <div class="rule"></div>
+    <p class="highlight">I'm grateful for the learning, for the people around me, and for all the moments that helped me grow.</p>
+  </section>
+  <section class="hidden">
+    <div class="kicker">A lesson I'm taking with me</div>
+    <h2>Make room for what makes you feel alive.</h2>
+    <p>Have good people around you. Try to make the people happy around you. Create or be in an encouraging and exciting environment. Keep learning, keep exploring, and say yes to experiences that help you grow. This year, that meant picking up a new skill — pickleball.</p>
+    <p>Spend more time with family. Make memories with good friends. Try a new adventure, build a better quality of life, and take care of the little things that bring happiness.</p>
+    <p class="highlight">And above all, don't forget to have fun. Do more of what makes you happy.</p>
+  </section>
+  <section class="hidden">
+    <div class="kicker">People who made a difference</div>
+    <h2>Grateful for you.</h2>
+    <p>To the friends who showed up, encouraged me, and stood by me — thank you.</p>
+    <div class="names">
+      <div class="name">Tony<small>Friend</small></div>
+      <div class="name">Kevin<small>Friend</small></div>
+      <div class="name">Eddy<small>Friend</small></div>
+      <div class="name">Sathya<small>Friend</small></div>
+      <div class="name">Rhyme<small>Friend</small></div>
+      <div class="name">Matheus<small>Friend</small></div>
+      <div class="name">Jose<small>Friend</small></div>
+      <div class="name">Himanshu<small>Friend</small></div>
+      <div class="name">Mangesh<small>Friend</small></div>
+      <div class="name">Vinod<small>Friend</small></div>
+      <div class="name">Monideep<small>Friend</small></div>
+      <div class="name">Shell<small>Friend</small></div>
+    </div>
+    <p>Grateful, always, for the wonderful friends from my school and college days.</p>
+    <p>And to the people who made the professional journey richer, through support and guidance:</p>
+    <div class="names">
+      <div class="name">Ashvini<small>Professional circle</small></div>
+      <div class="name">Ashish<small>Professional circle</small></div>
+    </div>
+  </section>
+  <section class="hidden">
+    <div class="kicker">Always at the heart of it</div>
+    <h2>Family. Always.</h2>
+    <p>To my parents and my family — thank you for being my foundation, my constant, and a reminder of what truly matters. I hope to make more time, share more conversations, and create more memories together.</p>
+  </section>
+  <section class="hidden closing">
+    <div class="kicker">A wish for the year ahead</div>
+    <h2>Here's to more life.</h2>
+    <p>More meaningful connections. More learning. More courage to try new things. More adventures, more laughter, more time with the people we love — and more moments that make us feel grateful to be here.</p>
+    <p class="highlight">Wishing you and your loved ones a warm, joyful Christmas and a beautiful year ahead.</p>
+    <div class="signature">With gratitude, Nav</div>
+  </section>
+</main>
+<footer>Made with gratitude · Christmas 2026</footer>
+<script>
+const btn=document.getElementById('open'), message=document.getElementById('message');
+btn.addEventListener('click',()=>{message.classList.add('show');message.scrollIntoView({behavior:'smooth'});document.querySelectorAll('.hidden').forEach((el,i)=>setTimeout(()=>el.classList.add('show'),180*i));btn.textContent='A note from the heart';btn.disabled=true;});
+const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');let flakes=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);flakes=Array.from({length:Math.min(100,Math.floor(innerWidth/9))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2+0.5,s:Math.random()*0.7+0.25,d:Math.random()*0.5-0.25}));}
+function snow(){ctx.clearRect(0,0,innerWidth,innerHeight);ctx.fillStyle='rgba(255,248,230,.7)';flakes.forEach(f=>{ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.s;f.x+=f.d;if(f.y>innerHeight+5){f.y=-5;f.x=Math.random()*innerWidth;}if(f.x<-5)f.x=innerWidth+5;if(f.x>innerWidth+5)f.x=-5;});requestAnimationFrame(snow)}
+addEventListener('resize',resize);resize();snow();
+</script>
+</body>
+</html>
